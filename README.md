@@ -116,6 +116,11 @@ Python · Ultralytics YOLO (pose) · OpenCV · NumPy · Arduino / ESP32 · Raspb
 
 Training and deploying a detection model on real hardware, camera calibration, and debugging where a robot thinks it is versus where it really is.
 
+## Team
+
+- **Nurassyl** ([@Nurasylpro](https://github.com/Nurasylpro))
+- **Yera1y** ([@Yera1y](https://github.com/Yera1y)), co-author
+
 ## Follow WeedZap
 
 - YouTube: https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb
