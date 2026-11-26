@@ -2,7 +2,7 @@
 
 A robot that finds weeds with a camera and a custom YOLO model, then drives a laser over each one to burn it. No chemicals, no pulling.
 
- Final versions in action: [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) · [Instagram @w_eedzap](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr)
+Final versions in action: [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) · [Instagram @w_eedzap](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr)
 
 ![The current WeedZap gantry with its camera, laser tool and drivers](docs/story/gantry-current.webp)
 
@@ -74,7 +74,7 @@ Everything came together in the current system: a gantry over the growing bed, a
 |---|---|
 | ![The gantry firing the laser at a weed in the soil bed](docs/story/gantry-zapping-weed.webp) | ![The gantry running a laser test at night](docs/story/gantry-night-test.jpg) |
 
- For the final version of each part, watch the videos on [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) and [Instagram](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr).
+For the final version of each part, watch the videos on [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) and [Instagram](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr).
 
 ## Context
 
