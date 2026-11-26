@@ -2,7 +2,7 @@
 
 A robot that finds weeds with a camera and a custom YOLO model, then drives a laser over each one to burn it. No chemicals, no pulling.
 
-▶️ **Final versions in action:** [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) · [Instagram @w_eedzap](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr)
+ Final versions in action: [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) · [Instagram @w_eedzap](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr)
 
 ![The current WeedZap gantry with its camera, laser tool and drivers](docs/story/gantry-current.webp)
 
@@ -18,9 +18,9 @@ Before any robot, we had a simple question: can light kill a weed? We took a las
 
 <a href="docs/story/first-hand-laser-test.mp4"><img src="docs/story/first-hand-laser-test.gif" width="260" alt="Video of the first hand-held laser test"></a>
 
-🎥 [Watch the full video with sound](docs/story/first-hand-laser-test.mp4)
+ [Watch the full video with sound](docs/story/first-hand-laser-test.mp4)
 
-The next day, the weed showed the answer. The laser had destroyed its **phloem and xylem**, the channels that carry water and nutrients between the root and the leaves. Without them, the plant can't feed its upper part, so it dies. We don't need to burn the whole weed. One precise shot in the right place is enough. That became the core idea of WeedZap.
+The next day, the weed showed the answer. The laser had destroyed its phloem and xylem, the channels that carry water and nutrients between the root and the leaves. Without them, the plant can't feed its upper part, so it dies. We don't need to burn the whole weed. One precise shot in the right place is enough. That became the core idea of WeedZap.
 
 ### 2. Version 1: a small robot for the field
 
@@ -36,13 +36,13 @@ We worked on it for weeks: wiring, coding and testing outside until it worked. T
 
 ### 3. A real high-power laser: NUBM44 V2
 
-The hand test showed the idea works, but a field robot needs real power. We moved to the **NUBM44 V2** high-power blue laser diode. We worked with its driver, connected it to a microcontroller and built a small web page to control its power over Wi-Fi.
+The hand test showed the idea works, but a field robot needs real power. We moved to the NUBM44 V2 high-power blue laser diode. We worked with its driver, connected it to a microcontroller and built a small web page to control its power over Wi-Fi.
 
 ![Controlling the NUBM44 V2 laser power from a web page](docs/story/nubm44-laser-control.webp)
 
 ### 4. The universal tool mount
 
-For our smart greenhouse, we wanted the laser to work together with a mechanical tool. That meant designing a **universal tool mount**: one carriage that can pick up either the laser or a mechanical tool. This took a lot of design and many prints, more time than almost any other part.
+For our smart greenhouse, we wanted the laser to work together with a mechanical tool. That meant designing a universal tool mount: one carriage that can pick up either the laser or a mechanical tool. This took a lot of design and many prints, more time than almost any other part.
 
 | Design in CAD | Printed parts |
 |---|---|
@@ -50,7 +50,7 @@ For our smart greenhouse, we wanted the laser to work together with a mechanical
 
 ### 5. Teaching the robot to see weeds
 
-A laser is useless if it doesn't know where to shoot, so we put a lot of work into computer vision. I collected many weeds myself, planted them in boxes, measured them and photographed them again and again. From those photos I built our own dataset, labelled it and trained **YOLO** models to find each weed and the exact point to hit.
+A laser is useless if it doesn't know where to shoot, so we put a lot of work into computer vision. I collected many weeds myself, planted them in boxes, measured them and photographed them again and again. From those photos I built our own dataset, labelled it and trained YOLO models to find each weed and the exact point to hit.
 
 | Growing and measuring weeds for the dataset | |
 |---|---|
@@ -74,22 +74,22 @@ Everything came together in the current system: a gantry over the growing bed, a
 |---|---|
 | ![The gantry firing the laser at a weed in the soil bed](docs/story/gantry-zapping-weed.webp) | ![The gantry running a laser test at night](docs/story/gantry-night-test.jpg) |
 
-👉 For the final version of each part, watch the videos on [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) and [Instagram](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr).
+ For the final version of each part, watch the videos on [YouTube](https://youtu.be/jQHW0xfkkLQ?si=JcptZxX9xMJJeqWb) and [Instagram](https://www.instagram.com/w_eedzap?stkn=MWl5ODRhbG5hM2NrYg%3D%3D&utm_source=qr).
 
 ## Context
 
 | | |
 |---|---|
-| **Type** | Team hardware project |
-| **Built** | 2025 – 2026 |
-| **Area** | Computer vision · robotics · embedded |
+| Type | Team hardware project |
+| Built | 2025 – 2026 |
+| Area | Computer vision · robotics · embedded |
 
 ## How it works
 
-1. **Tour.** The gantry sweeps both rows with no tool attached, so the camera can see. At each stop it photographs the bed and asks the firmware for its real position.
-2. **Detect.** A YOLO pose model finds each weed and its crown (the point to burn).
-3. **Map.** Pixel coordinates become millimetres using a per-height calibration (homography + polynomial fit), plus a measured camera-to-laser offset.
-4. **Zap.** The gantry picks up the laser tool once, then visits every recorded weed and fires.
+1. Tour. The gantry sweeps both rows with no tool attached, so the camera can see. At each stop it photographs the bed and asks the firmware for its real position.
+2. Detect. A YOLO pose model finds each weed and its crown (the point to burn).
+3. Map. Pixel coordinates become millimetres using a per-height calibration (homography + polynomial fit), plus a measured camera-to-laser offset.
+4. Zap. The gantry picks up the laser tool once, then visits every recorded weed and fires.
 
 ## Results (current gantry)
 
@@ -101,7 +101,7 @@ Everything came together in the current system: a gantry over the growing bed, a
 
 | Folder | What's inside |
 |---|---|
-| `scripts/` | `weed_zap.py` (full run), `path.py` (pixel → mm and routing), `calibrate.py`, `measure_laser_offset.py`, `test_model.py`, debugging tools |
+| `scripts/` | `weed_zap.py` (full run), `path.py` (pixel  mm and routing), `calibrate.py`, `measure_laser_offset.py`, `test_model.py`, debugging tools |
 | `model/` | Trained YOLO weights (`best.pt`, …) |
 | `calibration/` | Saved calibration per height + camera-to-laser offset |
 | `firmware/` | Arduino / ESP32 gantry firmware |
@@ -118,8 +118,8 @@ Training and deploying a detection model on real hardware, camera calibration, a
 
 ## Team
 
-- **Nurassyl** ([@Nurasylpro](https://github.com/Nurasylpro))
-- **Yera1y** ([@Yera1y](https://github.com/Yera1y)), co-author
+- Nurassyl ([@Nurasylpro](https://github.com/Nurasylpro))
+- Yera1y ([@Yera1y](https://github.com/Yera1y)), co-author
 
 ## Follow WeedZap
 
